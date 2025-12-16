@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfg26-transpiler"
+version = "0.1.0"
+description = "CLI transpiler for учебный конфигурационный язык (вариант 26) -> TOML"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "lark>=1.1.9",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+cfg26 = "cfg26.cli:main"
